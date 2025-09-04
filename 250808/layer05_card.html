@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* div.boxWrap{
+            width:600px;
+            background:yellowgreen;
+        } */
+
+        body {
+            background: #ccc;
+        }
+
+        div.box {
+            width: 200px;
+            height: 120px;
+            background: red;
+            /* margin-left:auto; */
+            /* margin:auto; :margin의 최대값 */
+            /* margin-right:auto;
+            margin-top:auto;
+            margin-bottom:auto; */
+            /* margin:0 auto 0 auto;*/
+            margin: 0 auto;
+            /* ★ 가운데에 위치시키기 */
+        }
+
+        div.container {
+            width: 1120px;
+            height: 280px;
+            margin: auto;
+            /* background: cyan; */
+            padding:10px 0;
+            display:flex;
+            justify-content: space-between;
+        }
+
+        div.card {
+            width: 200px;
+            background: orange;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        div.card img {
+            display: block;
+            width: 100%;
+        }
+
+        div.card-body {
+            /* padding:10px 10px 20px 10px; */
+            padding: 10px;
+            padding-bottom: 20px;
+            background: orange;
+        }
+
+        div.card-body p {
+            font-size: 14px;
+        }
+
+        div.card-body button {
+            display: block;
+            border-radius: 5px;
+            width: 100%;
+            padding: 5px 0;
+            margin-top: 20px;
+            background: orangered;
+            border: none;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <div class="boxWrap">
+        <div class="box"></div>
+    </div> -->
+    <!-- <div class="box"></div>
+
+    <div class="container"></div>-->
+    <div class="container">
+        <div class="card">
+            <img src="./banner01.jpg" alt="이미지">
+            <div class="card-body">
+                <div>
+                    <h3>TITLE</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt, sequi.</p>
+                    <button>BUTTON</button>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./banner01.jpg" alt="이미지">
+            <div class="card-body">
+                <div>
+                    <h3>TITLE</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt, sequi.</p>
+                    <button>BUTTON</button>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./banner01.jpg" alt="이미지">
+            <div class="card-body">
+                <div>
+                    <h3>TITLE</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt, sequi.</p>
+                    <button>BUTTON</button>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./banner01.jpg" alt="이미지">
+            <div class="card-body">
+                <div>
+                    <h3>TITLE</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt, sequi.</p>
+                    <button>BUTTON</button>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./banner01.jpg" alt="이미지">
+            <div class="card-body">
+                <div>
+                    <h3>TITLE</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt, sequi.</p>
+                    <button>BUTTON</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

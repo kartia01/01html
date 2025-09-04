@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            /* box-sizing: border-box; */
+        }
+
+        .header{
+            width:1000px;
+            margin:auto;
+            background:lightcoral;
+            display:flex;
+            justify-content: space-between;
+        }
+
+        .menuWrap{
+            display:flex;
+            align-items: center;
+            width:500px;
+            background:violet;
+        }
+
+        .menu{
+            padding:10px;
+            background:lightsalmon;
+            border-radius: 10px;
+            margin-right:20px;
+        }
+
+        .util{
+            width:100px;
+            background:orange;
+        }
+
+        .visual{
+            height:300px;
+            background:lightblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="header"> <!-- display:flex -->
+        <img src="./logo01.png" alt="로고">
+        <div class="menuWrap"> <!-- display:flex -->
+            <div class="menu">HOME</div>
+            <div class="menu">COMPANY</div>
+            <div class="menu">PRODUCT</div>
+            <div class="menu">ONLINE</div>
+            <div class="menu">COMMUNITY</div>
+        </div>
+        <div class="util"></div>
+    </div>
+
+    <div class="visual"></div>
+</body>
+</html>

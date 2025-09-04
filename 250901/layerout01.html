@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* init */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        a:link,
+        a:visited {
+            text-decoration: none;
+            color: black;
+        }
+
+        ul,
+        ol,
+        li {
+            list-style: none;
+        }
+
+        /* menu */
+
+        .nav ul{
+            display:flex;
+        }
+
+        .nav ul li a{
+            display:block;
+            padding:10px 20px;
+            /* background:skyblue; */
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        .nav ul li a:hover{
+            background:blue;
+            color:white;
+        }
+
+        .headerWrap{
+            width:1200px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            margin:0 auto;
+            /* background:yellow; */
+        }
+
+        .hdWrap{
+            background:lightgray;
+            padding:20px 0;
+        }
+
+        .util a {
+            display:block;
+            background:yellow;
+            padding:10px 20px;
+            border-radius:10px;
+        }
+
+        img.vimg{
+            display:block;
+            margin:20px auto;
+            border-radius:30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="hdWrap">
+        <div class="headerWrap">
+            <h1>
+                <a href="#">
+                    <img src="./logo.png" width="103px" alt="네이버" />
+                </a>
+            </h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#">학교교육</a></li>
+                    <li><a href="#">교사연수</a></li>
+                    <li><a href="#">커뮤니티</a></li>
+                    <li><a href="#">자료실</a></li>
+                </ul>
+            </nav>
+            <div class="util">
+                <div><a href="#">카카오</a></div>
+            </div>
+        </div>
+    </div>
+
+    <img src="./b_g.jpg" alt="비주얼" class="vimg">
+</body>
+
+</html>

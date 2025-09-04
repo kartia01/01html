@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        header{
+            width:1200px;
+            height:100px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            margin:0 auto;
+        }
+
+        header a.logo{
+            margin-left:20px;
+        }
+
+        a.logo img{
+            width:50%;
+        }
+
+        nav.menu{
+            width: 600px;
+            height:80px;
+            display:flex;
+            align-items: center;
+        }
+
+        nav.menu ul{
+            width:100%;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav.menu ul li{
+            width:130px;
+            text-align: center;
+        }
+
+        nav.menu ul li a{
+            display:block;
+            width:100%;
+            font-weight:600;
+            text-align: center;
+        }
+
+        div.icons{
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            width:250px;
+            height:40px;
+            margin-right:20px;
+        }
+
+        div.icons a{
+            display:block;
+            height:80%;
+        }
+
+        div.icons a img{
+            height:100%;
+        }
+        .visualWrap{
+            /* background:#ffadad; */
+            width:1200px;
+            height:750px;
+            background-image:url(./img/b_g.jpg);
+            margin-left: auto;
+            margin-right:auto;
+            padding:100px;
+            border-radius:30px;
+        }
+        .contWrap{
+            width:500px;
+            height:100%;
+            display:flex;
+            flex-direction:column;
+            justify-content: space-between;
+        }
+
+        .btnWrap button.btn{
+            background:black;
+            color:white;
+            border:0 none;
+            border-radius:25px;
+            padding:10px 20px;
+        }
+
+        .btnWrap button.btn_outline{
+            background-color:initial;
+            color:black;
+            font-weight:bold;
+            border:1px solid black;
+            border-radius:25px;
+            padding:10px 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo"><img src="./img/logo.png" alt="로고이미지"></a>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="#">학교교육</a></li>
+                <li><a href="#">교사연수</a></li>
+                <li><a href="#">커뮤니티</a></li>
+                <li><a href="#">자료실</a></li>
+            </ul>
+        </nav>
+
+        <div class="icons">
+            <a href="#"><img src="./img/button.png" alt=""></a>
+            <a href="#"><img src="./img/user_icon.png" alt=""></a>
+            <a href="#"><img src="./img/menu_icon.png" alt=""></a>
+        </div>
+    </header>
+    <div class="visualWrap">
+        <div class="contWrap">
+            <div>
+                <h2>Lorem ipsum dolor sit, amet</h2>
+                <h4>Lorem ipsum dolor sit amet consectetur</h4>
+            </div>
+            <div class="btnWrap">
+                <button class="btn">25학년 2학기 학교교육 신청</button>
+                <!-- <a href="#" class="btn">test</a> -->
+                <button class="btn_outline">소식받기</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body,
+        html {
+            width: 100%;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        img {
+            display: block;
+            width: 150px;
+            margin-right: 20px;
+        }
+
+        div.menuWrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 800px;
+        }
+
+        div.iconWrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 150px;
+        }
+
+        div.icon {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 30px;
+            height: 30px;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-left: 20px;
+        }
+
+        div.visual {
+            background: url(./visual_img01.png) no-repeat center;
+            background-size:cover;
+            height:500px;
+            padding:50px 20%;
+        }
+
+        h3{
+            font-size: 32px;
+            margin-bottom:8px;
+        }
+
+        p{
+            font-size: 16px;
+        }
+
+        h5{
+            font-size:14px;
+            margin-bottom:10px;
+        }
+
+        button{
+            padding:4px 10px;
+            border:none;
+            border-radius: 15px;
+            background:darkblue;
+            color:#fff;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="./logo01.png" alt="로고">
+
+        <div class="menuWrap">
+            <div class="menu">HOME</div>
+            <div class="menu">COMPANY</div>
+            <div class="menu">PRODUCT</div>
+            <div class="menu">ONLINE</div>
+            <div class="menu">COMMUNITY</div>
+        </div>
+
+        <div class="iconWrap">
+            <div class="icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <div class="icon">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="visual">
+        <div class="text">
+            <h3>Lorem, ipsum dolor.</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cumque, alias.</p>
+            <h5>Lorem ipsum dolor sit amet.</h5>
+            <button>MORE</button>
+        </div>
+    </div>
+</body>
+
+</html>

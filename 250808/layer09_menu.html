@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .header{
+            width:1000px;
+            display:flex;
+            margin:auto;
+            justify-content: space-between;
+        }
+
+        .menuWrap{
+            display:flex;
+            width:500px;
+            background:blue;
+            justify-content:space-between;
+        }
+
+        .menu{
+            padding:10px;
+            background:lightblue;
+            border-radius:10px;
+        }
+
+        .iconWrap{
+            display:flex;
+            width:120px;
+            justify-content:space-between;
+        }
+
+        .iconWrap .icon{
+            width:35px;
+            height:35px;
+            background:greenyellow;
+            border-radius:18px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            border:2px solid #000;
+        }
+        .visual{
+            height:500px;
+            background:cyan;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="header">
+        <img src="logo01.png" alt="로고">
+        <div class="menuWrap">
+            <div class="menu">HOME</div>
+            <div class="menu">COMPANY</div>
+            <div class="menu">PRODUCT</div>
+            <div class="menu">ONLINE</div>
+            <div class="menu">COMMUNITY</div>
+        </div>
+
+    <div class="iconWrap">
+        <div class="icon">
+            <i class="fa-solid fa-user"></i>
+        </div>
+        <div class="icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+    </div>
+
+    <div class="visual"></div>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        
+        html{
+            font-size:15px;
+        }
+
+        body, p{
+            font-size:10px;
+        }
+
+        a:link, a:visited{
+            text-decoration: none;
+            color:black;
+        }
+
+        .link{
+            font-size: 1.8rem;
+            /* background:cyan; */
+            padding:10px;
+            display:block;
+        }
+
+        div.menu{
+            display:flex;
+            justify-content: space-between;
+            /* align-items:center; */
+            margin:0 auto;
+            width:1280px;
+            margin:0 auto;
+            /* background:lawngreen; */
+        }
+
+        div.menuWrap{
+            display:flex;
+            gap:50px;
+            /* background:lightgoldenrodyellow; */
+        }
+
+        a.link{
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <p style="font-size: 1.5em">안녕하세요
+        <a href="#" style="font-size:1.5em">test
+            <span style="font-size:1.5em">글자의 크기</span>
+        </a>
+    </p>
+    <p style="font-size: 1.5rem">
+        안녕하세요
+        <span style="font-size:1.5rem">만나서 반갑습니다.</span>
+    </p>
+    <!-- 1em = 16px, 1.8rem = 18px
+        em : 현재 사용하고 있는 요소의 font 값의 기준
+        rem : 최상위 요소(html) 기준 
+    -->
+
+        <div class="menu">
+            <img src="./logo.png" alt="">
+            <div class="menuWrap">
+                <a href="#" class="link">학교교육</a>
+                <a href="#" class="link">교사연수</a>
+                <a href="#" class="link">커뮤니티</a>
+                <a href="#" class="link">자료실</a>
+            </div>
+
+            <div class="ultil"><img src="./button.png" alt=""></div>
+        </div>    
+</body>
+</html>

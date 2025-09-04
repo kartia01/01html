@@ -1,0 +1,47 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+ol,ul{
+    list-style: none;
+}
+
+a:link, a:visited{
+    text-decoration: none;
+    color:black;
+}
+
+h1{
+    color:darkgray;
+}
+
+h1:hover{
+    background:darkblue;
+    color:white;
+}
+
+ul.menu li:first-child{
+    background:skyblue;
+}
+
+ul.menu li:last-child{
+    background:lightcoral;
+}
+
+/* div.boxWrap div:first-child{
+    background:orangered;
+}
+
+div.boxWrap div:nth-child(2){
+    background:red;
+} */
+
+div.boxWrap div:nth-child(2n){
+    background:red;
+}
+
+div.boxWrap div:nth-child(2n+1){
+    background:yellowgreen;
+}
