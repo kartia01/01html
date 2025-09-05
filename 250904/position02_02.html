@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .boxWrap{
+            background-color: aqua;
+            width:300px;
+            height:300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s;
+        }
+        .boxWrap:hover{
+            transform: rotate(45deg);
+        }
+
+        .circle{
+            width:50px;
+            height:50px;
+            background-color: blue;
+            border-radius: 25px;
+            position:absolute;
+            transition: 0.3s;
+        }
+
+        .boxWrap:hover .st1{
+            transform: translate(-60px, -60px);
+        }
+
+        .boxWrap:hover .st2{
+            transform: translate(60px, -60px);
+        }
+        .boxWrap:hover .st4{
+            transform: translate(-60px, 60px);
+        }
+        .boxWrap:hover .st5{
+            transform: translate(60px, 60px);
+        }
+    </style>
+</head>
+<body>
+    <div class="boxWrap">
+        <div class="circle st1"></div>
+        <div class="circle st2"></div>
+        <div class="circle "></div>
+        <div class="circle st4"></div>
+        <div class="circle st5"></div>
+    </div>
+</body>
+</html>

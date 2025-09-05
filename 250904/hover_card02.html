@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <style>
+        .container{
+            width: 1200px;
+            margin:0 auto;
+        }
+
+        .color1{
+            background:cyan;
+        }
+
+        .container h2{
+            text-align: center;
+            padding:20px 0;
+        }
+
+        .cardWrap{
+            display:flex;
+            justify-content: space-between;
+        }
+
+        .card{
+            width: 360px;
+            background:white;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .card img{
+            width:100%;
+        }
+
+        .card:hover img{
+            transition: 0.3s;
+            transform: translateY(-10px);
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .card-body{
+            background-color: white;
+            padding:16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container color1">
+        <h2>함께하는 교육과정</h2>
+        <div class="cardWrap">
+            <div class="card">
+                <img src="./img/cardImg01_01.png" alt="카드이미지">
+                <div class="card-body">
+                    <h3>Lorem, ipsum dolor.</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./img/cardImg01_02.png" alt="카드이미지">
+                <div class="card-body">
+                    <h3>Lorem, ipsum dolor.</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./img/cardImg01_03.png" alt="카드이미지">
+                <div class="card-body">
+                    <h3>Lorem, ipsum dolor.</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
