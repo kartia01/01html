@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        .visual {
+            background: skyblue;
+            height: 100vh;
+            width: 100%;
+            position: relative;
+        }
+
+        .visual .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .visual .swiper .slide {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .visual .swiper .bgimg1 {
+            background-image: url(./img/b_g.jpg);
+        }
+
+        .visual .swiper .bgimg2 {
+            background-image: url(./img/b_g02.jpg);
+        }
+
+        .visual .swiper .bgimg3 {
+            background-image: url(./img/b_g03.jpg);
+        }
+
+        .visual .swiper .bgimg4 {
+            background-image: url(./img/b_g04.jpg);
+        }
+
+        .visual .swiper .bgimg5 {
+            background-image: url(./img/b_g05.jpg);
+        }
+
+        .visual .swiper .textWrap {
+            width: 1280px;
+            color: white;
+        }
+
+        .visual .swiper .textWrap .sub {
+            margin-bottom: 20px;
+        }
+
+        .visual .swiper .textWrap .sub:after {
+            content: '';
+            width: 500px;
+            height: 2px;
+            background: white;
+            display: block;
+            margin-top: 60px;
+        }
+
+        .btnWrap {
+            width: 200px;
+            height: 100px;
+            position: absolute;
+            left: 320px;
+            bottom: 200px;
+            z-index: 999;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="visual">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide slide bgimg1">
+                    <div class="textWrap container">
+                        <h2 class="title">게임소통학교</h2>
+                        <h2 class="sub">Lorem ipsum dolor sit amet.</h2>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide bgimg2">
+                    <div class="textWrap container">
+                        <h2 class="title">게임소통학교</h2>
+                        <h2 class="sub">Lorem ipsum dolor sit amet.</h2>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide bgimg3">
+                    <div class="textWrap container">
+                        <h2 class="title">게임소통학교</h2>
+                        <h2 class="sub">Lorem ipsum dolor sit amet.</h2>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide bgimg4">
+                    <div class="textWrap container">
+                        <h2 class="title">게임소통학교</h2>
+                        <h2 class="sub">Lorem ipsum dolor sit amet.</h2>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide bgimg5">
+                    <div class="textWrap container">
+                        <h2 class="title">게임소통학교</h2>
+                        <h2 class="sub">Lorem ipsum dolor sit amet.</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="btnWrap">
+            <span class="viewFre">번호</span>
+            <button class="prevBtn">prev</button>
+            <button class="nextBtn">next</button>
+        </div>
+    </div>
+
+    <div sytle="height:500px"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            navigation: {
+                nextEl: ".nextBtn",
+                prevEl: ".prevBtn",
+            },
+            pagination: {
+                el: ".viewFre",
+            },
+        });
+    </script>
+</body>
+
+</html>

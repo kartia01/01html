@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        .visual {
+            background-color: skyblue;
+            height: 100vh;
+            width: 100%;
+            /* min-height: 700px; */
+        }
+
+        .visual .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .visual .swiper .slide {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .visual .swiper .bgimg1 {
+            background-image: url(./img/b_g.jpg);
+        }
+
+        .visual .swiper .bgimg2 {
+            background-image: url(./img/b_g.jpg);
+        }
+
+        .visual .swiper .textWrap{
+            width:1280px;
+            color:white;
+        }
+
+        .visual .swiper .textWrap .sub {
+            margin-bottom: 20px;
+        }
+
+        .visual .swiper .textWrap .btnWrap {
+            width: 450px;
+        }
+
+        .visual .btnWrap {
+            width: 200px;
+            height: 100px;
+            position:absolute;
+            right:0;
+            bottom:10px;
+            z-index: 999;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="visual">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide slide bgimg1">
+                    <div class="textWrap container">
+                        <h2 class="title">게임소통학교</h2>
+                        <h2 class="sub">Lorem ipsum dolor sit amet.</h2>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide bgimg1">
+                    <div class="textWrap container">
+                        <h2 class="title">게임소통학교</h2>
+                        <h2 class="sub">Lorem ipsum dolor sit amet.</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="btnWrap">
+            <span class="viewFre">번호</span>
+            <button class="prevBtn">prev</button>
+            <button class="nextBtn">next</button>
+        </div>
+    </div>
+
+    <div style="height:500px"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            navigation: {
+                nextEl: ".nextBtn",
+                prevEl: ".prevBtn",
+            },
+            pagination: {
+                el: ".viewFre",
+            },
+        });
+    </script>
+</body>
+
+</html>
