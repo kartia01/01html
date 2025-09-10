@@ -1,0 +1,68 @@
+.boxWrap{
+    width:400px;
+    background: cyan;
+    display:flex;
+    gap:10px;
+    /* justify-content: space-between; */
+}
+
+.boxWrap div {
+    background: gold;
+    flex-grow:1; /* 1/n할 때 사용 */
+    /* width:100px; */
+}
+
+.boxWrap1{
+    width:100px;
+    background:lightblue;
+    display: flex;
+    gap:2px;
+}
+
+.boxWrap1 div {
+    background: lightgreen;
+    flex-grow:1;
+    border:1px solid black;
+}
+
+.boxWrap2{
+    background:skyblue;
+    display:flex;
+    width:300px;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.boxWrap2 div{
+    background:pink;
+    flex-grow:1;
+    /* width:calc((100% - 10px) / 2); */
+    width:calc((100% - 30px) / 4);
+    flex-basis: 60px;
+}
+
+.boxWrap3{
+    width:300px;
+    background: gray;
+    display: flex;
+    gap:10px;
+}
+
+.boxWrap3 div{
+    flex-grow: 1;
+    background: wheat;
+    transition: 0.3s;
+}
+
+.boxWrap3 .box2{
+    flex-grow:2;
+}
+
+.boxWrap3 .box3{
+    flex-grow:1.5;
+}
+
+.boxWrap3 div:hover{
+    background: white;
+    flex-grow:2;
+}
