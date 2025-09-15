@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="bg-color2 headerWrap">
+        <div class="container bg-color1 header">
+            <h1>
+                <a href="#">LOGO</a>                
+            </h1>
+            
+            <nav>
+                <ul class="menu">
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">제단소개</a></li>
+                    <li><a href="#">제단활동</a></li>
+                    <li><a href="#">제단소식</a></li>
+                </ul>
+            </nav>
+            <div class="toggle" onclick="toggleEv()">
+                <div class="bar1"></div>
+                <div class="bar2"></div>
+                <div class="bar3"></div>
+            </div>
+        </div>
+    </div>
+    <script>
+    //     function mybutton(){
+    //         // document.getElementsByClassName("toggle")[0].classList.toggle('active');
+            
+    //         const toggleElm = document.getElementById("list").classList
+
+    //         if(toggleElm.value == 'toggle'){
+    //             toggleElm.add('active');
+    //             document.querySelector(".toggle div.bar1").style.background = 'orange';
+    //             document.querySelector(".toggle div.bar3").style.background = 'orange';
+    //     }else{
+    //         toggleElm.remove('active');
+    //         document.querySelector(".toggle div.bar1").style.background = 'black';
+    //         document.querySelector(".toggle div.bar3").style.background = 'black';
+    //     }
+    // }
+    // function toggleEv(){
+    //     // alert();
+    //     document.querySelector(".menu").classList.toggle('view');
+    // }
+    function toggleEv(){
+        document.querySelector(".menu").classList.toggle('view');
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+.visual{
+    height:400px;
+    background: url(../img/b_g.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.visual h3{
+    /* font-size:5vw; */
+    font-size:40px;
+    font-weight: bold;
+}
+
+.online{
+    background:url(../img/visual02.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.copymenu ul,.copymenu li{
+    margin:0;
+    padding:0;
+    list-style: none;
+}
+
+/** css responsive  **/
+@media (max-width: 1399px) {
+
+}
+
+@media (max-width: 1199px) {
+
+}
+
+@media (max-width: 991px) {
+
+}
+
+@media (max-width: 767px) {
+
+}
+
+@media (max-width: 575px) {
+    .visual{
+        height:initial;
+    }
+
+    .visual h3 {
+        font-size: 20px;
+    }
+}
