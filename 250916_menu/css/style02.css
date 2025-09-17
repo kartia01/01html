@@ -1,0 +1,84 @@
+header {
+    position: relative;
+    background: whitesmoke;
+    z-index: 10;
+}
+
+h1 {
+    text-align: center;
+}
+
+header .container {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+ul.menu {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.container ul.menu>li {
+    /* width:200px; */
+    flex: 1 1 20%;
+    /* ★★★ */
+    position: relative;
+}
+
+
+.container ul.menu>li a {
+    display: block;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.container ul.menu>li:hover a {
+    background: darkblue;
+    color: white
+}
+
+.sub {
+    display: none;
+}
+
+.container ul.menu>li:hover ul.sub {
+    display: block;
+    position: absolute;
+    width: 100%;
+}
+
+.container ul.menu>li:hover ul.sub li a {
+    background: aqua;
+    color: black;
+}
+
+.container ul.menu>li:hover ul.sub li:hover a {
+    background: blue;
+    color: white;
+}
+
+.visual {
+    height: 800px;
+}
+
+.visual swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+.visual swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.visual swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
